@@ -1,0 +1,241 @@
+body {
+    font-family: Arial, sans-serif;
+background: linear-gradient(243deg, #00c853, #00695c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* mejor que height fijo */
+    margin: 0;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* BOTONES GENERALES */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* OCULTO */
+.hidden {
+    display: none;
+}
+
+/* ===== SLIDER ===== */
+/* ===== SLIDER GENERAL ===== */
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background: #000;
+}
+
+/* Slider centrado normal (como el final) */
+#final-slider {
+    width: 80%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+/* Slides */
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Botones */
+.slider .prev,
+.slider .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.slider .prev {
+    left: 10px;
+}
+
+.slider .next {
+    right: 10px;
+}
+
+/* ===== SLIDER LATERAL DERECHO ===== */
+    .side-slider {
+    position: fixed;
+    top: 50%;
+    right: -380px; /* oculto fuera de pantalla */
+    transform: translateY(-50%);
+    width: 340px;
+    max-width: 90%;
+    z-index: 1000;
+    transition: right 0.5s ease;
+}
+
+/* Cuando se abre */
+.side-slider.active {
+    right: 20px;
+}
+/* Botón oculto */
+.hidden {
+    display: none;
+}
+
+/* Slider cuadrado flotante */
+#independent-slider {
+    position: fixed;
+    bottom: 90px; /* arriba del botón */
+    right: 20px;
+    width: 350px;
+    height: 350px; /* MISMA altura que ancho = cuadrado */
+    background: #000;
+    border-radius: 20px;
+    overflow: hidden;
+    display: none;
+    z-index: 999;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Cuando esté activo */
+#independent-slider.active {
+    display: block;
+}
+
+/* Contenedor de slides */
+#independent-slider .slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Cada slide ocupa todo el cuadrado */
+#independent-slider .slide {
+    min-width: 100%;
+    height: 100%;
+}
+
+/* Imagen ajustada al cuadrado */
+#independent-slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* recorta sin deformar */
+}
+
+/* Botones */
+#independent-slider .prev,
+#independent-slider .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+#independent-slider .prev {
+    left: 10px;
+}
+
+#independent-slider .next {
+    right: 10px;
+}
+
+.reward-box {
+    text-align: center;
+}
+
+.reward-slider {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.reward-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.reward-slide {
+    min-width: 100%;
+    height: 100%;
+}
+
+.reward-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Botones */
+.reward-prev,
+.reward-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.reward-prev {
+    left: 10px;
+}
+
+.reward-next {
+    right: 10px;
+}
+
+/* Ajuste imagen lateral */
+.side-slider .slide img {
+    height: 280px;
+}

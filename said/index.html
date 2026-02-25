@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Chota veamos que tanto sabes de mi?</title>
+    <link rel="stylesheet" href="dise%C3%B1o.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>¿Chota veamos que tanto sabes de mi?</h1>
+
+    <div id="quiz-container">
+        <h2 id="question"></h2>
+        <div id="options"></div>
+    </div>
+
+    <p id="score"></p>
+
+    <button id="next-btn" class="hidden">Siguiente</button>
+    <button id="restart-btn" class="hidden">Reiniciar</button>
+<div id="reward" class="hidden reward-box">
+    <h2>🎉 ¡Premio desbloqueado! 🎉</h2>
+
+    <div class="reward-slider">
+        <div class="reward-slides">
+            <div class="reward-slide">
+                <img src="yoo/yo1.jpeg">
+            </div>
+            <div class="reward-slide">
+                <img src="yoo/yo2.jpeg">
+            </div>
+            <div class="reward-slide">
+                <img src="yoo/yo3.jpeg">
+            </div>
+              <div class="reward-slide">
+                <img src="yoo/yo4.jpeg">
+            </div>
+        </div>
+
+        <button class="reward-prev">❮</button>
+        <button class="reward-next">❯</button>
+    </div>
+
+    <p>Felicidades bonita 💖</p>
+</div>
+
+    <div id="fail-message" class="hidden fail-box">
+        <h2>Casi lo logras chota</h2>
+        <p>Inténtalo otra vez 💕</p>
+    </div>
+
+    <div id="final-slider" class="hidden slider">
+        <div class="slides">
+            <div class="slide"><img src="nosotros/img1.jpeg"></div>
+            <div class="slide"><img src="nosotros/img2.jpeg"></div>
+            <div class="slide"><img src="nosotros/img3.jpeg"></div>
+            <div class="slide"><img src="nosotros/img4.jpeg"></div>
+          <div class="slide"><img src="nosotros/img5.jpeg"></div>
+            <div class="slide"><img src="nosotros/img6.jpeg"></div>
+             <div class="slide"><img src="nosotros/img7.jpeg"></div>
+            <div class="slide"><img src="nosotros/img8.jpeg"></div>
+            <div class="slide"><img src="nosotros/img9.jpeg"></div>
+        </div>
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+    </div>
+</div>
+
+<button id="independent-slider-btn" class="hidden"
+style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 12px 20px; background: #d63384; color: white; border: none; border-radius: 10px; cursor: pointer;">
+Arranques de pasión 🔥
+</button>
+
+<div id="independent-slider" class="side-slider">
+    <div class="slides">
+        <div class="slide"><img src="arranques/arr1.jpeg"></div>
+        <div class="slide"><img src="arranques/arr2.jpeg"></div>
+        <div class="slide"><img src="arranques/arr3.jpeg"></div>
+        <div class="slide"><img src="arranques/arr4.jpeg"></div>
+        <div class="slide"><img src="arranques/arr5.jpeg"></div>
+        <div class="slide"><img src="arranques/arr6.jpeg"></div>
+        <div class="slide"><img src="arranques/arr7.jpeg"></div>
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+</div>
+
+<audio id="slider-music" src="doma.mp3" preload="auto"></audio>
+
+<script src="script.js" defer></script>
+</body>
+</html>
